@@ -15,11 +15,11 @@ body{
     align-items: center;   
     justify-content: space-between; 
     text-align: center;
-    padding: 20px;
+    padding: 2vw;
     background-color: whitesmoke;
     font-family: 'Monsterrat', sans-serif;
-    border-top:1/2rem;
-    border-bottom:100px;
+    border-top:1/2vw;
+    border-bottom:1vw;
     border-color:rgb(110, 108, 108);
     border-width:0.35vw;
     border-style: dotted;
@@ -27,9 +27,24 @@ body{
 
 .nav{
     list-style:none;
-    padding:10px;
+    padding:1em;
     display: flex;
-    gap:30px;
+    gap:1em;
+}
+
+.nav-link{
+    color:lightslategray;
+    width:8.8rem;
+    height:4.4rem;
+    font-size:1.2em;
+    border-radius:2.5rem
+    
+}
+
+.nav-link:hover{
+    color:white;
+    background-color:lightslategray;
+    transition:1s;
 }
 
 .search-container {
@@ -38,12 +53,12 @@ body{
     align-items: center;
     justify-content: center;
     width: 100%;
-    gap: 15px;
+    gap: 1vw;
 }
 
 .search {
     width: 30vw;
-    height: 35px;
+    height: 3em;
     text-align: center;
     border-radius: 10rem;
     display: block;
@@ -57,16 +72,17 @@ body{
 
 .car-container {
     text-align: center;
-    width: 850px;
+    width: 850em;
     max-width: 100%;
     margin: 0 auto;
 }
 
 .car-image {
     display: block;
-    width: 100%;
+    width: 50vw;
     height: auto;
-    border-radius: 30px
+    margin-left:25vw;
+    border-radius: 30px;
 }
 
 .car-details {
@@ -108,8 +124,96 @@ body{
 
 .About{
     text-align: right;
-    padding:20px;
+    padding: 20px;
     background-color: rgb(110, 108, 108);
     border-radius:20px;
     width:500px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-link {
+        width: auto;
+        height: auto;
+        font-size: 1em;
+        padding: 10px;
+    }
+
+    .search {
+        width: 70%;
+    }
+
+    #price {
+        width: 70%;
+    }
+
+    .car-container {
+        width: 100%;
+    }
+
+    .car-image {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .Why,
+    .contact,
+    .About {
+        width: 80%;
+        margin: 15px auto;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 10px;
+    }
+
+    .nav {
+        padding: 5px;
+    }
+
+    .nav-link {
+        font-size: 0.9em;
+    }
+
+    .search {
+        width: 90%;
+    }
+
+    #price {
+        width: 90%;
+    }
+
+    .car-image {
+        width: 95%;
+    }
+
+    .car-details {
+        font-size: 12px;
+    }
+
+    .Why,
+    .contact,
+    .About {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .bg {
+        background-attachment: scroll;
+    }
 }
