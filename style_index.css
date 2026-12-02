@@ -217,3 +217,151 @@ body{
         background-attachment: scroll;
     }
 }
+
+.contact-page {
+  background-color: grey;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-form {
+  background-color: rgba(177, 216, 220, 0.6);
+  background-blend-mode: overlay;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #837979;
+  width: 90%;
+  text-align: center;
+  border-radius: 15px;
+  box-sizing: border-box;
+  margin-top: 100px;
+}
+
+.contact-page .site-header {
+    padding: 1vw 2vw;
+    background-color: whitesmoke;
+    border-bottom: 0.35vw dotted rgb(110, 108, 108);
+}
+
+.contact-page .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.contact-page .nav-title {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: rgb(110, 108, 108);
+    text-decoration: none;
+}
+
+.contact-page .nav-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1em;
+}
+
+.contact-page .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.contact-page .nav-link[aria-current="page"] {
+    background-color: lightslategray;
+    color: white;
+}
+
+/* Form box (replaces your old .contact-form rule) */
+.contact-form {
+    background-color: whitesmoke;
+    max-width: 500px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 25px;
+    border: 0.35vw dotted rgb(110, 108, 108);
+    border-radius: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.contact-form h2 {
+    margin-top: 0;
+    color: rgb(110, 108, 108);
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: rgb(110, 108, 108);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    border: 1px solid #837979;
+    border-radius: 10px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: lightslategray;
+}
+
+.form-group input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    font-family: inherit;
+    color: white;
+    background-color: lightslategray;
+    border: none;
+    border-radius: 2.5rem;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.form-group input[type="submit"]:hover {
+    background-color: rgb(110, 108, 108);
+}
+
+@media (max-width: 768px) {
+    .contact-page .navbar {
+        flex-direction: column;
+    }
+
+    .contact-page .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contact-form {
+        margin-top: 30px;
+    }
+}

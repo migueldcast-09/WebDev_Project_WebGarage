@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>About the Owner</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" type="text/css" href="style_index.css"/>
+
+<body class="bg">
+
+<div class="header" >
+    <ul class="nav">
+        <li><button class="nav-link" onclick="location.href='index.html'">Home</button></li>
+        <li><button class="nav-link" onclick="location.href='about.html'">About the owner</button></li>
+        <li><button class="nav-link" onclick="location.href='contact.html'">Contact us</button></li>
+    </ul>
+
+    <h1 class="title">Wheels on Fire</h1>
+</div>
+
+
+    <div class="contact-form">
+        <h2>Contact Us</h2>
+        <form name="myForm" action="/submit" onsubmit="return validateForm()" method="post">
+            <div class="form-group">
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="fname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="Complaint">Reason Of inquiry:</label>
+                <select name="Complaint" id="Complaint">
+                    <option value="General">General</option>
+                    <option value="Feedback">Feedback</option>
+                    <option value="Tech">Technical Support</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Send Message">
+            </div>
+        </form>
+    </div>
+
+    <script>
+        function validateForm() {
+            let x = document.forms["myForm"]["fname"].value;
+            let email = document.forms["myForm"]["email"].value;
+            let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (x == "") {
+                alert("Name must be filled out");
+                return false;
+            }
+
+            if (!emailPattern.test(email)) {
+                alert("Please enter a valid email address");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</body>
+</html>
